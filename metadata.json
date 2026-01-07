@@ -1,0 +1,8 @@
+{
+  "name": "Campos Funk Oficial",
+  "description": "A plataforma definitiva para o Funk de Campos. Cadastro de artistas, vídeos, lives e player online/offline.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
